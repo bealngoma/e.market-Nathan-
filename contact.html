@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" /> 
+  <title>Contactez-nous — Pharmacie</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+  <!-- Partie gauche (infos et contacts) -->
+
+  <div class="wrap">
+    <section class="card" aria-labelledby="contact-title">
+      <div class="muted-top">Pharmacie</div>
+      <h1 id="contact-title">Contactez-nous</h1>
+      <p class="lead">Écrivez-nous — nous vous répondrons rapidement.</p>
+
+      <form action="#" method="post" novalidate>
+        <!-- Nom -->
+        <div class="field">
+          <input type="text" name="nom" placeholder="Nom" required>
+        </div>
+        
+        <!-- E.mail -->
+        <div class="field">
+          <input type="email" name="email" placeholder="Email" required>
+        </div>
+        
+        <!-- entrer le message -->
+        <div class="field">
+          <textarea name="message" placeholder="Votre message..." required></textarea>
+        </div>
+
+        <!-- accepter les conditions d'itul. -->
+        <label class="consent">
+          <input type="checkbox" name="accept" required>
+          <span>J'accepte l'utilisation de mes données pour recevoir une réponse.</span>
+        </label>
+        
+        <!-- Bouton envoyer -->
+        <button type="submit" class="btn">Envoyer</button>
+      </form>
+    </section>
+    
+    <!-- Partie droite (image) -->
+
+    <aside class="panel" aria-label="Présentation">
+      <div class="title">Pharmacie moderne</div>
+        <div class="imagebox" role="img" aria-label="Visuel pharmaci">
+            <img src="photo.jpeg" alt="pharmacy-img">
+        </div>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>
